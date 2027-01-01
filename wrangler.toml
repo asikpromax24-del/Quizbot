@@ -1,0 +1,23 @@
+name = "quizbot"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "quiz_bdbot_db"
+database_id = "89e3e859-bac2-4286-8586-b2a2d553fe98"
+
+[[kv_namespaces]]
+binding = "KV_BINDING"
+id = "a9bf1d3053b24e3982387d748cc279f1"
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "QUIZ_ROOM"
+class_name = "QuizRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["QuizRoom"]
