@@ -1,0 +1,19 @@
+name = "quiz-bdbot"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "quiz_bdbot_db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[kv_namespaces]]
+binding = "QUIZ_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+[ai]
+binding = "AI"
+
+# Set secrets via:
+# wrangler secret put BOT_TOKEN
+# wrangler secret put WEBHOOK_SECRET
